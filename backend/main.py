@@ -900,8 +900,8 @@ def serve_drive_media(file_id: str):
 # ==============================================================================
 # Frontend Files / Cloud Health Check
 # ==============================================================================
-FRONTEND_DIR = os.path.dirname(os.path.abspath(__file__))
-
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+FRONTEND_DIR = BASE_DIR if os.path.exists(os.path.join(BASE_DIR, "index.html")) else os.path.dirname(BASE_DIR)
 @app.get("/", include_in_schema=False)
 def serve_portfolio():
     index_path = os.path.join(FRONTEND_DIR, "index.html")

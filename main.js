@@ -4,9 +4,9 @@
  */
 
 const API_BASE_URL = window.PORTFOLIO_API_BASE || (
-    window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1"
+    window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1" || window.location.protocol === "file:"
         ? "http://127.0.0.1:8001"
-        : "https://portfolio-fastapi-backend.onrender.com"
+        : window.location.origin
 );
 const API_BASE = `${API_BASE_URL}/api`;
 const MEDIA_BASE = window.PORTFOLIO_MEDIA_BASE || API_BASE_URL;

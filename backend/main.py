@@ -33,9 +33,10 @@ SESSION_COOKIE = "portfolio_admin_session"
 OWNER_RECOVERY_KEY = os.getenv("OWNER_RECOVERY_KEY", "").strip()
 
 ALLOWED_ORIGINS = [
-    "https://portfolio-frontend.netlify.app/",
-    "http://127.0.0.1:8001",
-    "http://localhost:8001"
+      "https://sachin-portfolio-xq2f.onrender.com",
+      "https://portfolio-frontend.netlify.app",
+      "http://127.0.0.1:8001",
+      "http://localhost:8001"
 ]
 
 PUBLIC_API_GET_PREFIXES = (
